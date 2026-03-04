@@ -1,0 +1,10 @@
+C:\Users\Teacher\source\repos\secondclass\secondclass\bin\Debug\secondclass.exe.config
+C:\Users\Teacher\source\repos\secondclass\secondclass\bin\Debug\secondclass.exe
+C:\Users\Teacher\source\repos\secondclass\secondclass\bin\Debug\secondclass.pdb
+C:\Users\Teacher\source\repos\secondclass\secondclass\obj\Debug\secondclass.csproj.AssemblyReference.cache
+C:\Users\Teacher\source\repos\secondclass\secondclass\obj\Debug\secondclass.Form1.resources
+C:\Users\Teacher\source\repos\secondclass\secondclass\obj\Debug\secondclass.Properties.Resources.resources
+C:\Users\Teacher\source\repos\secondclass\secondclass\obj\Debug\secondclass.csproj.GenerateResource.cache
+C:\Users\Teacher\source\repos\secondclass\secondclass\obj\Debug\secondclass.csproj.CoreCompileInputs.cache
+C:\Users\Teacher\source\repos\secondclass\secondclass\obj\Debug\secondclass.exe
+C:\Users\Teacher\source\repos\secondclass\secondclass\obj\Debug\secondclass.pdb

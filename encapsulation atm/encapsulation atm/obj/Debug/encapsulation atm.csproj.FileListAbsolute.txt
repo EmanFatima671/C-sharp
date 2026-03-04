@@ -1,0 +1,7 @@
+C:\Users\Teacher\source\repos\encapsulation atm\encapsulation atm\bin\Debug\encapsulation atm.exe.config
+C:\Users\Teacher\source\repos\encapsulation atm\encapsulation atm\bin\Debug\encapsulation atm.exe
+C:\Users\Teacher\source\repos\encapsulation atm\encapsulation atm\bin\Debug\encapsulation atm.pdb
+C:\Users\Teacher\source\repos\encapsulation atm\encapsulation atm\obj\Debug\encapsulation atm.csproj.AssemblyReference.cache
+C:\Users\Teacher\source\repos\encapsulation atm\encapsulation atm\obj\Debug\encapsulation atm.csproj.CoreCompileInputs.cache
+C:\Users\Teacher\source\repos\encapsulation atm\encapsulation atm\obj\Debug\encapsulation atm.exe
+C:\Users\Teacher\source\repos\encapsulation atm\encapsulation atm\obj\Debug\encapsulation atm.pdb

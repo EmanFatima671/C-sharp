@@ -1,0 +1,129 @@
+﻿@model IEnumerable<Application_web.Models.Student>
+
+@{
+    ViewData["Title"] = "Students List";
+}
+
+<!-- Custom Background -->
+<style>
+    body {
+        background: linear-gradient(135deg, #e0f7fa, #f1f8e9);
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    .card {
+        border-radius: 15px;
+        overflow: hidden;
+    }
+
+    .card-header {
+        background: linear-gradient(90deg, #007bff, #00bcd4);
+        color: white;
+    }
+
+    .table th {
+        background-color: #007bff;
+        color: white;
+        vertical-align: middle;
+    }
+
+    .table tbody tr:hover {
+        background-color: #e3f2fd;
+        transition: background-color 0.3s ease;
+    }
+
+    .btn-group .btn {
+        margin: 0 2px;
+        font-weight: 500;
+    }
+
+    .btn i {
+        margin-right: 4px;
+    }
+
+    .footer-style {
+        background: #f8f9fa;
+        padding: 10px;
+        border-top: 1px solid #dee2e6;
+    }
+</style>
+
+<div class="container mt-5">
+    <div class="card shadow-lg">
+        <div class="card-header d-flex justify-content-between align-items-center">
+            <h3 class="mb-0"><i class="bi bi-people-fill"></i> Student Records</h3>
+            <a asp-action="Create" class="btn btn-light btn-sm shadow-sm">
+                <i class="bi bi-plus-circle-fill text-success"></i> Create Now
+            </a>
+        </div>
+
+        <div class="card-body bg-white">
+            <!-- 🔍 Search Bar -->
+            <form class="d-flex mb-4" asp-action="Index" method="get">
+                <input type="text" name="searchString" class="form-control me-2 shadow-sm"
+                       placeholder="🔍 Search by name or email..." />
+                <button type="submit" class="btn btn-primary shadow-sm">
+                    <i class="bi bi-search"></i> Search
+                </button>
+            </form>
+
+            <!-- 🧾 Table -->
+            <div class="table-responsive">
+                <table class="table table-hover table-bordered align-middle text-center shadow-sm">
+                    <thead>
+                        <tr>
+                            <th>@Html.DisplayNameFor(model => model.Name)</th>
+                            <th>@Html.DisplayNameFor(model => model.Email)</th>
+                            <th>@Html.DisplayNameFor(model => model.Age)</th>
+                            <th>@Html.DisplayNameFor(model => model.Gender)</th>
+                            <th>@Html.DisplayNameFor(model => model.Department)</th>
+                            <th>@Html.DisplayNameFor(model => model.EnrollmentDate)</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @if (Model != null && Model.Any())
+                        {
+                            foreach (var item in Model)
+                            {
+                                <tr>
+                                    <td>@Html.DisplayFor(modelItem => item.Name)</td>
+                                    <td>@Html.DisplayFor(modelItem => item.Email)</td>
+                                    <td>@Html.DisplayFor(modelItem => item.Age)</td>
+                                    <td>@Html.DisplayFor(modelItem => item.Gender)</td>
+                                    <td>@Html.DisplayFor(modelItem => item.Department)</td>
+                                    <td>@item.EnrollmentDate.ToString("dd MMM yyyy")</td>
+                                    <td>
+                                        <div class="btn-group" role="group">
+                                            <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-warning text-white shadow-sm">
+                                                <i class="bi bi-pencil-square"></i> Edit
+                                            </a>
+                                            <a asp-action="Details" asp-controller="Home" asp-route-id="@item.Id" class="btn btn-sm btn-info text-white shadow-sm">
+                                                <i class="bi bi-eye-fill"></i> Details
+                                            </a>
+                                            <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-danger shadow-sm">
+                                                <i class="bi bi-trash-fill"></i> Delete
+                                            </a>
+                                        </div>
+                                    </td>
+                                </tr>
+                            }
+                        }
+                        else
+                        {
+                            <tr>
+                                <td colspan="7" class="text-muted text-center py-4">
+                                    <i class="bi bi-exclamation-circle"></i> No student records found.
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="footer-style text-center text-muted">
+            <small>📘 Showing @Model?.Count() students • Updated @DateTime.Now.ToString("dd MMM yyyy hh:mm tt")</small>
+        </div>
+    </div>
+</div>

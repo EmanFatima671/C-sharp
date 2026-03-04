@@ -1,0 +1,7 @@
+C:\Users\Teacher\source\repos\inheritence\inheritence\bin\Debug\inheritence.exe.config
+C:\Users\Teacher\source\repos\inheritence\inheritence\bin\Debug\inheritence.exe
+C:\Users\Teacher\source\repos\inheritence\inheritence\bin\Debug\inheritence.pdb
+C:\Users\Teacher\source\repos\inheritence\inheritence\obj\Debug\inheritence.csproj.AssemblyReference.cache
+C:\Users\Teacher\source\repos\inheritence\inheritence\obj\Debug\inheritence.csproj.CoreCompileInputs.cache
+C:\Users\Teacher\source\repos\inheritence\inheritence\obj\Debug\inheritence.exe
+C:\Users\Teacher\source\repos\inheritence\inheritence\obj\Debug\inheritence.pdb

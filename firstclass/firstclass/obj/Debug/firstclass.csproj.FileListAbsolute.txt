@@ -1,0 +1,8 @@
+C:\Users\Teacher\source\repos\firstclass\firstclass\bin\Debug\firstclass.exe.config
+C:\Users\Teacher\source\repos\firstclass\firstclass\bin\Debug\firstclass.exe
+C:\Users\Teacher\source\repos\firstclass\firstclass\bin\Debug\firstclass.pdb
+C:\Users\Teacher\source\repos\firstclass\firstclass\obj\Debug\firstclass.csproj.AssemblyReference.cache
+C:\Users\Teacher\source\repos\firstclass\firstclass\obj\Debug\firstclass.csproj.CoreCompileInputs.cache
+C:\Users\Teacher\source\repos\firstclass\firstclass\obj\Debug\firstclass.exe
+C:\Users\Teacher\source\repos\firstclass\firstclass\obj\Debug\firstclass.pdb
+C:\Users\Teacher\source\repos\firstclass\firstclass\obj\Debug\firstclass.exe.config
