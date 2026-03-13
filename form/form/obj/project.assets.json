@@ -8169,11 +8169,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Teacher\\source\\repos\\form\\form\\form.csproj",
+      "projectUniqueName": "C:\\Users\\Teacher\\Desktop\\C-sharp\\form\\form\\form.csproj",
       "projectName": "form",
-      "projectPath": "C:\\Users\\Teacher\\source\\repos\\form\\form\\form.csproj",
+      "projectPath": "C:\\Users\\Teacher\\Desktop\\C-sharp\\form\\form\\form.csproj",
       "packagesPath": "C:\\Users\\Teacher\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Teacher\\source\\repos\\form\\form\\obj\\",
+      "outputPath": "C:\\Users\\Teacher\\Desktop\\C-sharp\\form\\form\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

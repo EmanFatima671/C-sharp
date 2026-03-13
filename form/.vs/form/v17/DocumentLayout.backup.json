@@ -1,45 +1,45 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Teacher\\source\\repos\\form\\",
+  "WorkspaceRootPath": "C:\\Users\\Teacher\\Desktop\\C-sharp\\form\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{BE804902-F960-41CD-8909-83051B0D6DF0}|form\\form.csproj|c:\\users\\teacher\\source\\repos\\form\\form\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{BE804902-F960-41CD-8909-83051B0D6DF0}|form\\form.csproj|c:\\users\\teacher\\desktop\\c-sharp\\form\\form\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BE804902-F960-41CD-8909-83051B0D6DF0}|form\\form.csproj|solutionrelative:form\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BE804902-F960-41CD-8909-83051B0D6DF0}|form\\form.csproj|c:\\users\\teacher\\source\\repos\\form\\form\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{BE804902-F960-41CD-8909-83051B0D6DF0}|form\\form.csproj|c:\\users\\teacher\\desktop\\c-sharp\\form\\form\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{BE804902-F960-41CD-8909-83051B0D6DF0}|form\\form.csproj|solutionrelative:form\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BE804902-F960-41CD-8909-83051B0D6DF0}|form\\form.csproj|c:\\users\\teacher\\source\\repos\\form\\form\\views\\home\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{BE804902-F960-41CD-8909-83051B0D6DF0}|form\\form.csproj|c:\\users\\teacher\\desktop\\c-sharp\\form\\form\\views\\home\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{BE804902-F960-41CD-8909-83051B0D6DF0}|form\\form.csproj|solutionrelative:form\\views\\home\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BE804902-F960-41CD-8909-83051B0D6DF0}|form\\form.csproj|c:\\users\\teacher\\source\\repos\\form\\form\\form.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{BE804902-F960-41CD-8909-83051B0D6DF0}|form\\form.csproj|c:\\users\\teacher\\desktop\\c-sharp\\form\\form\\form.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{BE804902-F960-41CD-8909-83051B0D6DF0}|form\\form.csproj|solutionrelative:form\\form.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BE804902-F960-41CD-8909-83051B0D6DF0}|form\\form.csproj|c:\\users\\teacher\\source\\repos\\form\\form\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{BE804902-F960-41CD-8909-83051B0D6DF0}|form\\form.csproj|c:\\users\\teacher\\desktop\\c-sharp\\form\\form\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BE804902-F960-41CD-8909-83051B0D6DF0}|form\\form.csproj|solutionrelative:form\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BE804902-F960-41CD-8909-83051B0D6DF0}|form\\form.csproj|c:\\users\\teacher\\source\\repos\\form\\form\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{BE804902-F960-41CD-8909-83051B0D6DF0}|form\\form.csproj|c:\\users\\teacher\\desktop\\c-sharp\\form\\form\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{BE804902-F960-41CD-8909-83051B0D6DF0}|form\\form.csproj|solutionrelative:form\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BE804902-F960-41CD-8909-83051B0D6DF0}|form\\form.csproj|c:\\users\\teacher\\source\\repos\\form\\form\\views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{BE804902-F960-41CD-8909-83051B0D6DF0}|form\\form.csproj|c:\\users\\teacher\\desktop\\c-sharp\\form\\form\\views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{BE804902-F960-41CD-8909-83051B0D6DF0}|form\\form.csproj|solutionrelative:form\\views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BE804902-F960-41CD-8909-83051B0D6DF0}|form\\form.csproj|c:\\users\\teacher\\source\\repos\\form\\form\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{BE804902-F960-41CD-8909-83051B0D6DF0}|form\\form.csproj|c:\\users\\teacher\\desktop\\c-sharp\\form\\form\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BE804902-F960-41CD-8909-83051B0D6DF0}|form\\form.csproj|solutionrelative:form\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BE804902-F960-41CD-8909-83051B0D6DF0}|form\\form.csproj|c:\\users\\teacher\\source\\repos\\form\\form\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{BE804902-F960-41CD-8909-83051B0D6DF0}|form\\form.csproj|c:\\users\\teacher\\desktop\\c-sharp\\form\\form\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{BE804902-F960-41CD-8909-83051B0D6DF0}|form\\form.csproj|solutionrelative:form\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BE804902-F960-41CD-8909-83051B0D6DF0}|form\\form.csproj|c:\\users\\teacher\\source\\repos\\form\\form\\models\\studentdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{BE804902-F960-41CD-8909-83051B0D6DF0}|form\\form.csproj|c:\\users\\teacher\\desktop\\c-sharp\\form\\form\\models\\studentdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BE804902-F960-41CD-8909-83051B0D6DF0}|form\\form.csproj|solutionrelative:form\\models\\studentdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -56,9 +56,9 @@
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "Delete.cshtml",
-              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\form\\form\\Views\\Home\\Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Teacher\\Desktop\\C-sharp\\form\\form\\Views\\Home\\Delete.cshtml",
               "RelativeDocumentMoniker": "form\\Views\\Home\\Delete.cshtml",
-              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\form\\form\\Views\\Home\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Teacher\\Desktop\\C-sharp\\form\\form\\Views\\Home\\Delete.cshtml",
               "RelativeToolTip": "form\\Views\\Home\\Delete.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -68,22 +68,21 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Details.cshtml",
-              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\form\\form\\Views\\Home\\Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Teacher\\Desktop\\C-sharp\\form\\form\\Views\\Home\\Details.cshtml",
               "RelativeDocumentMoniker": "form\\Views\\Home\\Details.cshtml",
-              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\form\\form\\Views\\Home\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Teacher\\Desktop\\C-sharp\\form\\form\\Views\\Home\\Details.cshtml",
               "RelativeToolTip": "form\\Views\\Home\\Details.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-28T15:00:56.968Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-28T15:00:56.968Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
               "Title": "Create.cshtml",
-              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\form\\form\\Views\\Home\\Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Teacher\\Desktop\\C-sharp\\form\\form\\Views\\Home\\Create.cshtml",
               "RelativeDocumentMoniker": "form\\Views\\Home\\Create.cshtml",
-              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\form\\form\\Views\\Home\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Teacher\\Desktop\\C-sharp\\form\\form\\Views\\Home\\Create.cshtml",
               "RelativeToolTip": "form\\Views\\Home\\Create.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -93,9 +92,9 @@
               "$type": "Document",
               "DocumentIndex": 5,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\form\\form\\Views\\Home\\Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Teacher\\Desktop\\C-sharp\\form\\form\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "form\\Views\\Home\\Index.cshtml",
-              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\form\\form\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Teacher\\Desktop\\C-sharp\\form\\form\\Views\\Home\\Index.cshtml",
               "RelativeToolTip": "form\\Views\\Home\\Index.cshtml",
               "ViewState": "AgIAAFEAAAAAAAAAAIBZwFcAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -105,9 +104,9 @@
               "$type": "Document",
               "DocumentIndex": 4,
               "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\form\\form\\Controllers\\HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Teacher\\Desktop\\C-sharp\\form\\form\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "form\\Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\form\\form\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Teacher\\Desktop\\C-sharp\\form\\form\\Controllers\\HomeController.cs",
               "RelativeToolTip": "form\\Controllers\\HomeController.cs",
               "ViewState": "AgIAAGsAAAAAAAAAAAAAwG8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -117,9 +116,9 @@
               "$type": "Document",
               "DocumentIndex": 8,
               "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\form\\form\\appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Teacher\\Desktop\\C-sharp\\form\\form\\appsettings.json",
               "RelativeDocumentMoniker": "form\\appsettings.json",
-              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\form\\form\\appsettings.json",
+              "ToolTip": "C:\\Users\\Teacher\\Desktop\\C-sharp\\form\\form\\appsettings.json",
               "RelativeToolTip": "form\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
@@ -129,9 +128,9 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\form\\form\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\Teacher\\Desktop\\C-sharp\\form\\form\\Program.cs",
               "RelativeDocumentMoniker": "form\\Program.cs",
-              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\form\\form\\Program.cs",
+              "ToolTip": "C:\\Users\\Teacher\\Desktop\\C-sharp\\form\\form\\Program.cs",
               "RelativeToolTip": "form\\Program.cs",
               "ViewState": "AgIAAAwAAAAAAAAAAAAAAAgAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -142,9 +141,9 @@
               "$type": "Document",
               "DocumentIndex": 9,
               "Title": "StudentDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\form\\form\\Models\\StudentDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Teacher\\Desktop\\C-sharp\\form\\form\\Models\\StudentDbContext.cs",
               "RelativeDocumentMoniker": "form\\Models\\StudentDbContext.cs",
-              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\form\\form\\Models\\StudentDbContext.cs",
+              "ToolTip": "C:\\Users\\Teacher\\Desktop\\C-sharp\\form\\form\\Models\\StudentDbContext.cs",
               "RelativeToolTip": "form\\Models\\StudentDbContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -154,9 +153,9 @@
               "$type": "Document",
               "DocumentIndex": 7,
               "Title": "Student.cs",
-              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\form\\form\\Models\\Student.cs",
+              "DocumentMoniker": "C:\\Users\\Teacher\\Desktop\\C-sharp\\form\\form\\Models\\Student.cs",
               "RelativeDocumentMoniker": "form\\Models\\Student.cs",
-              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\form\\form\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\Teacher\\Desktop\\C-sharp\\form\\form\\Models\\Student.cs",
               "RelativeToolTip": "form\\Models\\Student.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -166,9 +165,9 @@
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "form.csproj",
-              "DocumentMoniker": "C:\\Users\\Teacher\\source\\repos\\form\\form\\form.csproj",
+              "DocumentMoniker": "C:\\Users\\Teacher\\Desktop\\C-sharp\\form\\form\\form.csproj",
               "RelativeDocumentMoniker": "form\\form.csproj",
-              "ToolTip": "C:\\Users\\Teacher\\source\\repos\\form\\form\\form.csproj",
+              "ToolTip": "C:\\Users\\Teacher\\Desktop\\C-sharp\\form\\form\\form.csproj",
               "RelativeToolTip": "form\\form.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
